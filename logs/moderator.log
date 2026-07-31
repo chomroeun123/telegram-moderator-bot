@@ -3326,3 +3326,43 @@ telegram.error.Conflict: Conflict: terminated by other getUpdates request; make 
 task: <Task pending name='Application:8951753518:update_fetcher' coro=<Application._update_fetcher() running at C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py:1233> wait_for=<Future pending cb=[Task.task_wakeup()]>>
 [2026-07-31 12:18:06] [ERROR] [asyncio] Task was destroyed but it is pending!
 task: <Task pending name='Updater:start_polling:polling_task' coro=<network_retry_loop() running at C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py:200> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[Task.task_wakeup()]>
+[2026-07-31 22:15:47] [INFO] [BotMain] Starting Telegram Moderation Bot in Polling Mode...
+[2026-07-31 22:15:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getMe "HTTP/1.1 200 OK"
+[2026-07-31 22:15:48] [INFO] [BotMain] Initializing SQLite database connection...
+[2026-07-31 22:15:48] [INFO] [BotMain] Database initialized successfully.
+[2026-07-31 22:15:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getMe "HTTP/1.1 200 OK"
+[2026-07-31 22:15:48] [INFO] [BotMain] Bot booted successfully: @notfiy_bot_bot (ID: 8951753518)
+[2026-07-31 22:15:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteWebhook "HTTP/1.1 200 OK"
+[2026-07-31 22:15:48] [INFO] [apscheduler.scheduler] Scheduler started
+[2026-07-31 22:15:48] [INFO] [telegram.ext.Application] Application started
+[2026-07-31 22:15:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:16:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:16:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:16:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:16:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:16:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/restrictChatMember "HTTP/1.1 200 OK"
+[2026-07-31 22:17:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 22:17:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/answerCallbackQuery "HTTP/1.1 200 OK"
+[2026-07-31 22:17:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/editMessageText "HTTP/1.1 200 OK"
+[2026-07-31 22:17:27] [INFO] [ModeratorBot] ACTION: Captcha Passed | USER: @chomroeun_penh (5936459746) | CHAT: -1001656042298 | REASON: Verified Human via Inline Button
+[2026-07-31 22:17:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 22:17:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:17:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 22:18:52] [INFO] [telegram.ext.Application] Application is stopping. This might take a moment.
+[2026-07-31 22:18:52] [INFO] [apscheduler.scheduler] Scheduler has been shut down
+[2026-07-31 22:18:52] [INFO] [telegram.ext.Application] Application.stop() complete
