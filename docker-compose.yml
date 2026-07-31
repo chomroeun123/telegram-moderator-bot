@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  telegram-moderator:
+    build: .
+    container_name: telegram-moderator-bot
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./badwords.json:/app/badwords.json

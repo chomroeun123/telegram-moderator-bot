@@ -1,0 +1,30 @@
+{
+  "description": "Forbidden words list for Telegram Moderation Bot (Khmer, English, Unicode)",
+  "bad_words": [
+    "spam",
+    "scam",
+    "crypto giveaway",
+    "free bitcoin",
+    "free usdt",
+    "whatsapp me",
+    "dm for price",
+    "invest now",
+    "100x profit",
+    "អា",
+    "ចុយ",
+    "ថោក",
+    "មី",
+    "ក្បាលក្ត",
+    "ក្ត",
+    "កណ្តួយ",
+    "ក្ដ",
+    " fuck ",
+    "shit",
+    "bitch",
+    "asshole",
+    "bastard",
+    " 🔞 ",
+    " 🎰 ",
+    " 💎 FREE 💎 "
+  ]
+}

@@ -1,0 +1,2782 @@
+[2026-07-31 10:42:43] [CRITICAL] [BotMain] BOT_TOKEN is missing! Set BOT_TOKEN in .env and restart.
+[2026-07-31 10:46:30] [INFO] [BotMain] Starting Telegram Moderation Bot in Polling Mode...
+[2026-07-31 10:46:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getMe "HTTP/1.1 200 OK"
+[2026-07-31 10:46:31] [INFO] [BotMain] Initializing SQLite database connection...
+[2026-07-31 10:46:31] [INFO] [BotMain] Database initialized successfully.
+[2026-07-31 10:46:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getMe "HTTP/1.1 200 OK"
+[2026-07-31 10:46:31] [INFO] [BotMain] Bot booted successfully: @notfiy_bot_bot (ID: 8951753518)
+[2026-07-31 10:46:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteWebhook "HTTP/1.1 200 OK"
+[2026-07-31 10:46:31] [INFO] [apscheduler.scheduler] Scheduler started
+[2026-07-31 10:46:31] [INFO] [telegram.ext.Application] Application started
+[2026-07-31 10:46:42] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:46:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:47:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:47:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:47:23] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:47:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:47:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:47:54] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:48:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:48:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:48:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:48:35] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:48:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:48:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:49:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:49:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:49:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:49:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:49:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:49:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:50:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:50:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:50:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:50:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:50:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:50:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:51:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:51:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:51:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:51:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:51:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:51:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:52:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:52:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:52:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 10:52:30] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:52:31] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:52:33] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:52:35] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:52:38] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:52:43] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:52:51] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:53:02] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:53:19] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:53:45] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:54:15] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:54:45] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:55:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:16] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\penhc\Downloads\telegram-moderator-bot-python (1)\telegram-moderator\handlers\admin.py", line 100, in handle_settings_toggle_callback
+    if not query or not query.data or not query.effective_chat:
+                                          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CallbackQuery' object has no attribute 'effective_chat'
+[2026-07-31 10:55:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:55:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:55:38] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\http11.py", line 136, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\http11.py", line 106, in handle_async_request
+    ) = await self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\http11.py", line 177, in _receive_response_headers
+    event = await self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.READ_NUM_BYTES, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ReadError: 
+[2026-07-31 10:55:39] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:55:40] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:55:42] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 101, in handle_async_request
+    raise exc
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_async\connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_backends\anyio.py", line 113, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_httpxrequest.py", line 303, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+[2026-07-31 10:55:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:56:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:56:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:56:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:56:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:56:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:56:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:57:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:57:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:57:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:57:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:57:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:57:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:58:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:58:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:58:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:58:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:58:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:59:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:59:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:59:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:59:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:59:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 10:59:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:00:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:00:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:00:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:00:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:00:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:00:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:01:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:01:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:01:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:01:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:01:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:01:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:02:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:02:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:02:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:02:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:02:42] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:02:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:03:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:03:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:03:23] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:03:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:03:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:04:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:04:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:04:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:05:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:05:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:05:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:05:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:05:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:05:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:06:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:06:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:06:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:06:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:06:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:06:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:07:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:07:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:07:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:07:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:07:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:08:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:08:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:08:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:08:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:08:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:08:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:09:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:09:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:09:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:09:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:09:42] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:09:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:10:03] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:10:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:10:23] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:10:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:10:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:10:54] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:11:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:11:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:11:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:11:35] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:11:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:11:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:12:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:12:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:12:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:12:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:12:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:12:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:13:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:13:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:13:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:13:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:13:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:13:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:14:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:14:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:14:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:14:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:14:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:14:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:15:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:15:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:15:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:15:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:15:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:16:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:16:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:16:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:16:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:16:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:16:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:17:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:17:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:17:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:17:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:17:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:17:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:18:03] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:18:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:18:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:18:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:18:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:18:54] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:19:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:19:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:19:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:19:35] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:19:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:19:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:20:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:20:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:20:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:20:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:20:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:20:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:21:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:21:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:21:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:21:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:21:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:21:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:22:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:22:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:22:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:22:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:22:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:23:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:23:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:23:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:23:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:23:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:23:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:24:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:24:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:24:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:24:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:24:42] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:24:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:25:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:25:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:25:23] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:25:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:25:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:25:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:26:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:26:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:26:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:26:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:26:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:26:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:27:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:27:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:27:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:27:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:30:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:31:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:31:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:31:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:31:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:31:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:31:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:32:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:32:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:32:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:32:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:32:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:33:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:33:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:33:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:33:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:33:42] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:33:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:34:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:34:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:34:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:34:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:34:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:34:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:35:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:35:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:35:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:35:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:35:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:35:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:36:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:10] [INFO] [ModeratorBot] ACTION: Dangerous File Deleted | USER: @toeu_ty (713817126) | CHAT: -1001656042298 | REASON: File Extension Violation (ជួយពិនិត្យបន្តិច.exe) | CONTENT: 'ជួយពិនិត្យបន្តិច.exe...'
+[2026-07-31 11:36:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:36:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:11] [INFO] [ModeratorBot] ACTION: Dangerous File Deleted | USER: @toeu_ty (713817126) | CHAT: -1001656042298 | REASON: File Extension Violation (ជួយពិនិត្យបន្តិច.exe) | CONTENT: 'ជួយពិនិត្យបន្តិច.exe...'
+[2026-07-31 11:36:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:36:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:36:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:29] [INFO] [ModeratorBot] ACTION: Dangerous File Deleted | USER: @toeu_ty (713817126) | CHAT: -1001656042298 | REASON: File Extension Violation (navicat17_premium_en_x64.exe) | CONTENT: 'navicat17_premium_en_x64.exe...'
+[2026-07-31 11:36:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:36:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:36:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:37:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:37:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:37:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:37:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:37:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:37:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:38:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:38:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:38:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:38:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:38:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:38:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:39:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:39:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:39:14] [INFO] [ModeratorBot] ACTION: Dangerous File Deleted | USER: @toeu_ty (713817126) | CHAT: -1001656042298 | REASON: File Extension Violation (ទាញយកមេរៀនភាសាដោយឥតគិតថ្លៃនៅលើកុំព្យូទ័ររបស់អ្នក.exe) | CONTENT: 'ទាញយកមេរៀនភាសាដោយឥតគិតថ្លៃនៅលើកុំព្យូទ័ររបស់អ្នក.e...'
+[2026-07-31 11:39:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:39:23] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:39:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:40:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:40:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:40:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:40:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:40:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:40:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:41:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:42:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:42:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:43:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:43:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:43:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:43:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:43:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:44:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:44:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:44:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:45:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:45:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:45:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:45:12] [INFO] [ModeratorBot] ACTION: Bad Word Deleted | USER: @toeu_ty (713817126) | CHAT: -1001656042298 | REASON: Forbidden Word Violation | CONTENT: 'spam...'
+[2026-07-31 11:45:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:45:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:45:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:45:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:45:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:45:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:45:50] [INFO] [ModeratorBot] ACTION: Bad Word Deleted | USER: @toeu_ty (713817126) | CHAT: -1001656042298 | REASON: Forbidden Word Violation | CONTENT: 'fuck...'
+[2026-07-31 11:45:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:45:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:45:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:45:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:46:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:46:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:46:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:46:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:46:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:46:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:47:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:47:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getChatMember "HTTP/1.1 200 OK"
+[2026-07-31 11:47:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/deleteMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:47:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:47:07] [INFO] [ModeratorBot] ACTION: Dangerous File Deleted | USER: @chhenghornhat (918543860) | CHAT: -1001656042298 | REASON: File Extension Violation (ទាញយកមេរៀនភាសាដោយឥតគិតថ្លៃនៅលើកុំព្យូទ័ររបស់អ្នក.exe) | CONTENT: 'ទាញយកមេរៀនភាសាដោយឥតគិតថ្លៃនៅលើកុំព្យូទ័ររបស់អ្នក.e...'
+[2026-07-31 11:47:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/sendMessage "HTTP/1.1 200 OK"
+[2026-07-31 11:47:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:47:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:47:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:47:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:47:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:48:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:48:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:48:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:48:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:48:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:48:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:49:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:49:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:49:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:49:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:49:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:49:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:50:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:50:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:50:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:50:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:50:42] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:50:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:51:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:51:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:51:23] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:51:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:51:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:51:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:52:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:52:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:52:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:52:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:52:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:52:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:53:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:53:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:53:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:53:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:53:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:53:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:54:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:54:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:54:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:54:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:54:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:54:58] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:55:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:55:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:55:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:55:39] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:55:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:55:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:56:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:56:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:56:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
