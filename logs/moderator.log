@@ -2780,3 +2780,549 @@ telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo faile
 [2026-07-31 11:56:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
 [2026-07-31 11:56:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
 [2026-07-31 11:56:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:56:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:56:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:57:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:57:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:57:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:57:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:57:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:57:52] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:58:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:58:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:58:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:58:33] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:58:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:58:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:59:03] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:59:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:59:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:59:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:59:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 11:59:54] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:00:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:00:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:00:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:00:35] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:00:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:00:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:01:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:01:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:01:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:01:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:01:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:01:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:02:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:02:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:02:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:02:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:02:48] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:02:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:03:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:03:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:03:29] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:03:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:03:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:04:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:04:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:04:20] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:04:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:04:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:04:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:05:01] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:05:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:05:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:05:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:05:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:05:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:06:03] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:06:14] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:06:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:06:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:06:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:06:55] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:07:05] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:07:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:07:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:07:36] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:07:46] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:07:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:08:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:08:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:08:27] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:08:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:08:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:08:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:09:08] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:09:18] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:09:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:09:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:09:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:09:59] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:10:09] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:10:19] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:10:30] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:10:40] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:10:50] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:11:00] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:11:10] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:11:21] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:11:31] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:11:41] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:11:51] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:12:02] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:12:12] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:12:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:12:32] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:12:43] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:12:53] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:13:03] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:13:13] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:13:24] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:13:34] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:13:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:13:54] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:14:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:14:15] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:14:25] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:14:35] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:14:45] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:14:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:15:06] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:15:16] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:15:26] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:15:37] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:15:47] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:15:57] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:16:07] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:16:17] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:16:28] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:16:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 200 OK"
+[2026-07-31 12:16:44] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:16:44] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:16:49] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:16:49] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:16:56] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:16:56] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:17:04] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:17:04] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:17:11] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:17:11] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:17:22] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:17:22] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:17:38] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:17:38] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:17:54] [INFO] [httpx] HTTP Request: POST https://api.telegram.org/bot8951753518:AAEz2FYPbIZJlkmDwqhxGSdCq2b4dKBEHPA/getUpdates "HTTP/1.1 409 Conflict"
+[2026-07-31 12:17:54] [ERROR] [BotMain] Exception occurred while handling an update:
+Traceback (most recent call last):
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-07-31 12:18:06] [ERROR] [asyncio] Task was destroyed but it is pending!
+task: <Task pending name='Application:8951753518:update_fetcher' coro=<Application._update_fetcher() running at C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_application.py:1233> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+[2026-07-31 12:18:06] [ERROR] [asyncio] Task was destroyed but it is pending!
+task: <Task pending name='Updater:start_polling:polling_task' coro=<network_retry_loop() running at C:\laragon\bin\python\python-3.13\Lib\site-packages\telegram\ext\_utils\networkloop.py:200> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[Task.task_wakeup()]>
