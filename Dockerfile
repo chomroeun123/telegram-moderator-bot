@@ -27,4 +27,6 @@ RUN mkdir -p data logs
 RUN useradd -m botuser && chown -R botuser:botuser /app
 USER botuser
 
+EXPOSE 8080
+
 CMD ["python", "bot.py"]

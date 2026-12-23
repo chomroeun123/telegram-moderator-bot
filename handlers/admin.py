@@ -5,6 +5,7 @@ Implements administrative commands for Telegram group moderators:
 Strictly restricted to Telegram Administrators and Bot Owners.
 """
 
+import html
 import json
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ChatPermissions
 from telegram.ext import ContextTypes
@@ -26,13 +27,13 @@ async def command_admins(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
 
     try:
         administrators = await context.bot.get_chat_administrators(update.effective_chat.id)
-        msg_lines = [f"🛡️ <b>Administrators of {update.effective_chat.title}:</b>\n"]
+        msg_lines = [f"🛡️ <b>Administrators of {html.escape(update.effective_chat.title or 'Group')}:</b>\n"]
 
         for admin in administrators:
             user = admin.user
             title = admin.custom_title or ("Owner" if admin.status == "creator" else "Admin")
             status_icon = "👑" if admin.status == "creator" else "⭐️"
-            msg_lines.append(f"{status_icon} <b>{user.first_name}</b> (@{user.username or 'N/A'}) - <i>{title}</i>")
+            msg_lines.append(f"{status_icon} <b>{html.escape(user.first_name or 'User')}</b> (@{html.escape(user.username or 'N/A')}) - <i>{html.escape(title)}</i>")
 
         await update.effective_message.reply_text("\n".join(msg_lines), parse_mode="HTML")
     except Exception as e:
@@ -88,7 +89,7 @@ async def command_settings(update: Update, context: ContextTypes.DEFAULT_TYPE) -
     markup = InlineKeyboardMarkup(keyboard)
     text = (
         f"⚙️ <b>Group Moderation Settings</b>\n\n"
-        f"Click any feature below to toggle protection on or off for <b>{update.effective_chat.title}</b>:"
+        f"Click any feature below to toggle protection on or off for <b>{html.escape(update.effective_chat.title or 'Group')}</b>:"
     )
 
     await update.effective_message.reply_text(text=text, reply_markup=markup, parse_mode="HTML")
@@ -246,9 +247,9 @@ async def command_warnings(update: Update, context: ContextTypes.DEFAULT_TYPE) -
     warn_count = await db_instance.get_warnings(target_user.id, chat_id)
 
     await update.effective_message.reply_text(
-        f"📊 <b>Warning Status for {target_user.first_name}</b> (<code>{target_user.id}</code>):\n"
+        f"📊 <b>Warning Status for {html.escape(target_user.first_name or 'User')}</b> (<code>{target_user.id}</code>):\n"
         f"<b>Current Warnings:</b> {warn_count} / 3\n"
-        f"<i>Use `/unmute` or clear warnings to reset user standing.</i>",
+        f"<i>Use <code>/unmute</code> or clear warnings to reset user standing.</i>",
         parse_mode="HTML"
     )
 
@@ -282,7 +283,7 @@ async def command_mute(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
             until_date=until
         )
 
-        user_mention = f"<a href='tg://user?id={target_user.id}'>{target_user.first_name}</a>"
+        user_mention = f"<a href='tg://user?id={target_user.id}'>{html.escape(target_user.first_name or 'User')}</a>"
         await update.effective_message.reply_text(
             f"🔇 {user_mention} has been <b>muted for {minutes} minutes</b> by administrator.",
             parse_mode="HTML"
@@ -317,7 +318,13 @@ async def command_unmute(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             user_id=target_user.id,
             permissions=ChatPermissions(
                 can_send_messages=True,
-                can_send_media_messages=True,
+                can_send_audios=True,
+                can_send_documents=True,
+                can_send_photos=True,
+                can_send_videos=True,
+                can_send_video_notes=True,
+                can_send_voice_notes=True,
+                can_send_polls=True,
                 can_send_other_messages=True,
                 can_add_web_page_previews=True
             )
@@ -325,7 +332,7 @@ async def command_unmute(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
 
         await db_instance.reset_warnings(target_user.id, update.effective_chat.id)
 
-        user_mention = f"<a href='tg://user?id={target_user.id}'>{target_user.first_name}</a>"
+        user_mention = f"<a href='tg://user?id={target_user.id}'>{html.escape(target_user.first_name or 'User')}</a>"
         await update.effective_message.reply_text(
             f"🔊 {user_mention} has been <b>unmuted</b>. Warnings reset to 0.",
             parse_mode="HTML"
@@ -358,10 +365,10 @@ async def command_ban(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
 
     try:
         await context.bot.ban_chat_member(chat_id=update.effective_chat.id, user_id=target_user.id)
-        user_mention = f"<a href='tg://user?id={target_user.id}'>{target_user.first_name}</a>"
+        user_mention = f"<a href='tg://user?id={target_user.id}'>{html.escape(target_user.first_name or 'User')}</a>"
 
         await update.effective_message.reply_text(
-            f"🚫 {user_mention} has been <b>banned</b> from the group.\n<b>Reason:</b> {reason}",
+            f"🚫 {user_mention} has been <b>banned</b> from the group.\n<b>Reason:</b> {html.escape(reason)}",
             parse_mode="HTML"
         )
 
@@ -390,7 +397,7 @@ async def command_unban(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
 
     try:
         await context.bot.unban_chat_member(chat_id=update.effective_chat.id, user_id=target_user.id, only_if_banned=True)
-        user_mention = f"<a href='tg://user?id={target_user.id}'>{target_user.first_name}</a>"
+        user_mention = f"<a href='tg://user?id={target_user.id}'>{html.escape(target_user.first_name or 'User')}</a>"
 
         await update.effective_message.reply_text(
             f"✅ {user_mention} has been <b>unbanned</b> and may now rejoin the group.",
@@ -420,16 +427,16 @@ async def command_help(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
         f"• <b>Flood Protection:</b> Max 5 messages per 10s. Triggers 10-minute mute.\n"
         f"• <b>New Member Captcha:</b> 5-minute human verification timeout.\n\n"
         f"<b>Admin Commands:</b>\n"
-        f"• `/admins` - List group administrators\n"
-        f"• `/settings` - Toggle protection rules\n"
-        f"• `/addword <word>` - Add word to badwords.json\n"
-        f"• `/removeword <word>` - Remove word from badwords.json\n"
-        f"• `/warnings` - View user warning status\n"
-        f"• `/mute [minutes]` - Mute user (reply to message)\n"
-        f"• `/unmute` - Unmute user & reset warnings\n"
-        f"• `/ban [reason]` - Ban user from group\n"
-        f"• `/unban` - Unban user\n"
-        f"• `/help` - Show this guide"
+        f"• <code>/admins</code> - List group administrators\n"
+        f"• <code>/settings</code> - Toggle protection rules\n"
+        f"• <code>/addword &lt;word&gt;</code> - Add word to badwords.json\n"
+        f"• <code>/removeword &lt;word&gt;</code> - Remove word from badwords.json\n"
+        f"• <code>/warnings</code> - View user warning status\n"
+        f"• <code>/mute [minutes]</code> - Mute user (reply to message)\n"
+        f"• <code>/unmute</code> - Unmute user &amp; reset warnings\n"
+        f"• <code>/ban [reason]</code> - Ban user from group\n"
+        f"• <code>/unban</code> - Unban user\n"
+        f"• <code>/help</code> - Show this guide"
     )
 
     await update.effective_message.reply_text(help_text, parse_mode="HTML")

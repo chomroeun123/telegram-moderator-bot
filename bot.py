@@ -19,6 +19,7 @@ from telegram.ext import (
 from config import BOT_TOKEN, validate_config
 from database.db import db_instance
 from filters.custom_filters import IS_LINK, IS_DANGEROUS_FILE, IS_BADWORD
+from web_dashboard import set_bot_info, start_dashboard_server
 from handlers.moderation import (
     handle_link_violation,
     handle_dangerous_file,
@@ -58,6 +59,7 @@ async def post_init(application) -> None:
     logger.info("Database initialized successfully.")
 
     bot_info = await application.bot.get_me()
+    set_bot_info(bot_info.username, bot_info.id, bot_info.first_name)
     logger.info(f"Bot booted successfully: @{bot_info.username} (ID: {bot_info.id})")
 
 
@@ -105,6 +107,9 @@ def main() -> None:
 
     # --- Error Handler ---
     application.add_error_handler(error_handler)
+
+    # Start Dashboard & Health Check HTTP Server (for local UI & Render Free Web Service)
+    start_dashboard_server()
 
     # Start Polling Mode
     logger.info("Starting Telegram Moderation Bot in Polling Mode...")

@@ -186,8 +186,11 @@ class Database:
             raise ValueError(f"Invalid setting key: {key}")
 
         async with aiosqlite.connect(self.db_path) as db:
-            # Ensure row exists
-            await self.get_settings(chat_id)
+            # Ensure row exists without opening a nested connection
+            await db.execute("""
+                INSERT OR IGNORE INTO settings (chat_id, link_protection, file_protection, badwords_filter, flood_protection, captcha_enabled)
+                VALUES (?, 1, 1, 1, 1, 1)
+            """, (chat_id,))
             await db.execute(f"UPDATE settings SET {key} = ?, updated_at = CURRENT_TIMESTAMP WHERE chat_id = ?", (value, chat_id))
             await db.commit()
 

@@ -4,10 +4,11 @@ Processes inbound messages for unauthorized links, dangerous file uploads,
 forbidden Khmer/English bad words, and rapid flood spamming.
 """
 
+import html
 import time
 import datetime
 from collections import defaultdict
-from typing import Dict, List
+from typing import Dict, List, Tuple
 from telegram import Update, ChatPermissions
 from telegram.ext import ContextTypes
 from config import (
@@ -22,8 +23,40 @@ from database.db import db_instance
 from utils.admin_check import is_admin
 from utils.logger import log_moderation_event
 
-# In-Memory Sliding Window Tracker for Flood Protection: user_id -> List of timestamps
-user_message_timestamps: Dict[int, List[float]] = defaultdict(list)
+# In-Memory Sliding Window Tracker for Flood Protection: (chat_id, user_id) -> List of timestamps
+user_message_timestamps: Dict[Tuple[int, int], List[float]] = defaultdict(list)
+
+
+def _format_user_mention(user_id: int, first_name: str) -> str:
+    return f"<a href='tg://user?id={user_id}'>{html.escape(first_name or 'User')}</a>"
+
+
+async def _apply_escalation(
+    context: ContextTypes.DEFAULT_TYPE,
+    chat_id: int,
+    user_id: int,
+    warn_count: int
+) -> str:
+    """Applies mute on 2nd offense and ban on 3rd+ offense. Returns status suffix."""
+    if warn_count == WARN_MUTE_THRESHOLD:
+        until = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=WARN_MUTE_DURATION)
+        try:
+            await context.bot.restrict_chat_member(
+                chat_id=chat_id,
+                user_id=user_id,
+                permissions=ChatPermissions(can_send_messages=False),
+                until_date=until
+            )
+        except Exception:
+            pass
+        return "\n🔇 <b>Action:</b> Muted for 30 minutes.\n<i>Next violation will result in a permanent ban.</i>"
+    elif warn_count >= WARN_BAN_THRESHOLD:
+        try:
+            await context.bot.ban_chat_member(chat_id=chat_id, user_id=user_id)
+        except Exception:
+            pass
+        return "\n🚫 <b>Action:</b> Banned from the group."
+    return "\n<i>Next violation will result in a 30-minute mute.</i>"
 
 
 async def handle_link_violation(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -55,7 +88,7 @@ async def handle_link_violation(update: Update, context: ContextTypes.DEFAULT_TY
     # 2. Add warning and check escalation
     warn_count = await db_instance.add_warning(user.id, chat.id, "Unauthorized Link / Domain Invite")
 
-    user_mention = f"<a href='tg://user?id={user.id}'>{user.first_name}</a>"
+    user_mention = _format_user_mention(user.id, user.first_name)
 
     if warn_count == 1:
         # First Offense: Warning
@@ -134,14 +167,16 @@ async def handle_dangerous_file(update: Update, context: ContextTypes.DEFAULT_TY
     except Exception:
         pass
 
-    user_mention = f"<a href='tg://user?id={user.id}'>{user.first_name}</a>"
+    user_mention = _format_user_mention(user.id, user.first_name)
     warn_count = await db_instance.add_warning(user.id, chat.id, f"Dangerous File: {file_name}")
+    escalation_note = await _apply_escalation(context, chat.id, user.id, warn_count)
 
     reply_msg = (
         f"🚨 <b>DANGEROUS FILE DETECTED!</b>\n"
-        f"User {user_mention} attempted to send a risky executable or script (<code>{file_name}</code>).\n"
+        f"User {user_mention} attempted to send a risky executable or script (<code>{html.escape(file_name)}</code>).\n"
         f"The file has been deleted immediately to protect members from malware.\n"
         f"<b>Warning Count:</b> {warn_count}/3"
+        f"{escalation_note}"
     )
 
     await chat.send_message(text=reply_msg, parse_mode="HTML")
@@ -184,12 +219,14 @@ async def handle_badword_violation(update: Update, context: ContextTypes.DEFAULT
         pass
 
     warn_count = await db_instance.add_warning(user.id, chat.id, "Forbidden Word / Profanity")
-    user_mention = f"<a href='tg://user?id={user.id}'>{user.first_name}</a>"
+    user_mention = _format_user_mention(user.id, user.first_name)
+    escalation_note = await _apply_escalation(context, chat.id, user.id, warn_count)
 
     reply_msg = (
         f"🤬 {user_mention}, please keep conversation respectful and family-friendly!\n"
         f"Your message was deleted due to forbidden language.\n"
         f"<b>Warning Count:</b> {warn_count}/3"
+        f"{escalation_note}"
     )
 
     await chat.send_message(text=reply_msg, parse_mode="HTML")
@@ -228,18 +265,19 @@ async def handle_flood_control(update: Update, context: ContextTypes.DEFAULT_TYP
 
     now = time.time()
     user_id = user.id
+    flood_key = (chat.id, user_id)
 
     # Add current timestamp to window
-    timestamps = user_message_timestamps[user_id]
+    timestamps = user_message_timestamps[flood_key]
     timestamps.append(now)
 
     # Filter out timestamps older than FLOOD_TIME_WINDOW (10 seconds)
-    user_message_timestamps[user_id] = [t for t in timestamps if now - t <= FLOOD_TIME_WINDOW]
+    user_message_timestamps[flood_key] = [t for t in timestamps if now - t <= FLOOD_TIME_WINDOW]
 
     # Check message count
-    if len(user_message_timestamps[user_id]) >= FLOOD_MAX_MESSAGES:
+    if len(user_message_timestamps[flood_key]) >= FLOOD_MAX_MESSAGES:
         # Reset window to avoid repeating trigger instantly
-        user_message_timestamps[user_id].clear()
+        user_message_timestamps[flood_key].clear()
 
         # Delete the triggering message
         try:
@@ -259,7 +297,7 @@ async def handle_flood_control(update: Update, context: ContextTypes.DEFAULT_TYP
         except Exception:
             pass
 
-        user_mention = f"<a href='tg://user?id={user.id}'>{user.first_name}</a>"
+        user_mention = _format_user_mention(user.id, user.first_name)
         warning_text = (
             f"🌊 <b>FLOOD PROTECTION ACTIVATED!</b>\n"
             f"User {user_mention} sent too many messages in a short time (>5 msgs / 10s).\n"

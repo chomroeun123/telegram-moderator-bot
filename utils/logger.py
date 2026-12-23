@@ -4,6 +4,7 @@ Logs structured events to disk file (logs/moderator.log) and SQLite database.
 Optionally forwards critical alerts to LOG_CHAT_ID channel.
 """
 
+import html
 import logging
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
@@ -30,11 +31,12 @@ file_handler = RotatingFileHandler(
 )
 file_handler.setFormatter(formatter)
 
-# Configure Root Logger
+# Configure Root Logger (avoid duplicate handlers on re-import)
 root_logger = logging.getLogger()
 root_logger.setLevel(logging.INFO)
-root_logger.addHandler(console_handler)
-root_logger.addHandler(file_handler)
+if not root_logger.handlers:
+    root_logger.addHandler(console_handler)
+    root_logger.addHandler(file_handler)
 
 logger = logging.getLogger("ModeratorBot")
 
@@ -76,13 +78,13 @@ async def log_moderation_event(
         try:
             alert_text = (
                 f"🛡️ <b>[MODERATION LOG]</b>\n\n"
-                f"<b>Action:</b> {action}\n"
-                f"<b>User:</b> {safe_username} (<code>{user_id}</code>)\n"
-                f"<b>Reason:</b> {reason}\n"
+                f"<b>Action:</b> {html.escape(str(action))}\n"
+                f"<b>User:</b> {html.escape(safe_username)} (<code>{user_id}</code>)\n"
+                f"<b>Reason:</b> {html.escape(str(reason))}\n"
                 f"<b>Chat ID:</b> <code>{chat_id}</code>\n"
             )
             if message_text:
-                alert_text += f"<b>Message:</b> <code>{message_text[:100]}</code>"
+                alert_text += f"<b>Message:</b> <code>{html.escape(message_text[:100])}</code>"
 
             await context.bot.send_message(
                 chat_id=LOG_CHAT_ID,

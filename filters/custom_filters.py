@@ -7,7 +7,7 @@ import re
 import json
 import logging
 from pathlib import Path
-from typing import List, Set
+from typing import List, Set, Pattern
 from telegram import Message
 from telegram.ext.filters import MessageFilter
 from config import BADWORDS_FILE, FORBIDDEN_EXTENSIONS
@@ -67,6 +67,8 @@ class ForbiddenWordsFilter(MessageFilter):
         super().__init__()
         self.badwords_path = badwords_path
         self._bad_words: Set[str] = set()
+        self._ascii_patterns: List[Pattern[str]] = []
+        self._unicode_words: Set[str] = set()
         self.reload_words()
 
     def reload_words(self) -> None:
@@ -74,6 +76,8 @@ class ForbiddenWordsFilter(MessageFilter):
         if not self.badwords_path.exists():
             logger.warning(f"Bad words file {self.badwords_path} not found.")
             self._bad_words = set()
+            self._ascii_patterns = []
+            self._unicode_words = set()
             return
 
         try:
@@ -81,6 +85,18 @@ class ForbiddenWordsFilter(MessageFilter):
                 data = json.load(f)
                 words = data.get("bad_words", [])
                 self._bad_words = {w.strip().lower() for w in words if w.strip()}
+
+            ascii_patterns: List[Pattern[str]] = []
+            unicode_words: Set[str] = set()
+            for word in self._bad_words:
+                # Use word boundaries for plain ASCII words/phrases to reduce false positives
+                if word.isascii() and re.match(r"^[a-z0-9\s]+$", word):
+                    ascii_patterns.append(re.compile(r"\b" + re.escape(word) + r"\b", re.IGNORECASE))
+                else:
+                    unicode_words.add(word)
+
+            self._ascii_patterns = ascii_patterns
+            self._unicode_words = unicode_words
             logger.info(f"Loaded {len(self._bad_words)} bad words into memory.")
         except Exception as e:
             logger.error(f"Failed to load bad words: {e}")
@@ -92,8 +108,11 @@ class ForbiddenWordsFilter(MessageFilter):
         text = (message.text or "") + " " + (message.caption or "")
         text_lower = text.lower()
 
-        # Check exact phrase or substring match for Khmer, English & Unicode symbols
-        for word in self._bad_words:
+        for pattern in self._ascii_patterns:
+            if pattern.search(text):
+                return True
+
+        for word in self._unicode_words:
             if word in text_lower:
                 return True
 

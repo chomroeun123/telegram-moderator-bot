@@ -6,6 +6,7 @@ Automatically restricts/removes members who fail verification.
 
 import asyncio
 import datetime
+import html
 from typing import Dict
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ChatPermissions
 from telegram.ext import ContextTypes
@@ -41,7 +42,7 @@ async def handle_new_member(update: Update, context: ContextTypes.DEFAULT_TYPE) 
             is_verified=0 if captcha_enabled else 1
         )
 
-        user_mention = f"<a href='tg://user?id={new_user.id}'>{new_user.first_name}</a>"
+        user_mention = f"<a href='tg://user?id={new_user.id}'>{html.escape(new_user.first_name or 'User')}</a>"
 
         if not captcha_enabled:
             welcome_text = (
@@ -141,7 +142,13 @@ async def handle_verification_callback(update: Update, context: ContextTypes.DEF
             user_id=clicker_user.id,
             permissions=ChatPermissions(
                 can_send_messages=True,
-                can_send_media_messages=True,
+                can_send_audios=True,
+                can_send_documents=True,
+                can_send_photos=True,
+                can_send_videos=True,
+                can_send_video_notes=True,
+                can_send_voice_notes=True,
+                can_send_polls=True,
                 can_send_other_messages=True,
                 can_add_web_page_previews=True
             )
@@ -156,7 +163,7 @@ async def handle_verification_callback(update: Update, context: ContextTypes.DEF
     await query.answer("✅ Verification Successful! Welcome to the group.", show_alert=True)
     try:
         await query.edit_message_text(
-            text=f"✅ <b>Verification Completed!</b>\nWelcome <a href='tg://user?id={clicker_user.id}'>{clicker_user.first_name}</a>, you may now send messages.",
+            text=f"✅ <b>Verification Completed!</b>\nWelcome <a href='tg://user?id={clicker_user.id}'>{html.escape(clicker_user.first_name or 'User')}</a>, you may now send messages.",
             parse_mode="HTML"
         )
     except Exception:
@@ -203,7 +210,7 @@ async def _captcha_timeout_checker(
             pass
 
         # Send alert
-        alert_msg = f"⏳ User <b>{user_name}</b> failed human verification within 5 minutes and was automatically removed."
+        alert_msg = f"⏳ User <b>{html.escape(user_name or 'User')}</b> failed human verification within 5 minutes and was automatically removed."
         await context.bot.send_message(chat_id=chat_id, text=alert_msg, parse_mode="HTML")
 
         await log_moderation_event(
