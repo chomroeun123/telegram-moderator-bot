@@ -18,11 +18,12 @@ from telegram.ext import (
 
 from config import BOT_TOKEN, validate_config
 from database.db import db_instance
-from filters.custom_filters import IS_LINK, IS_DANGEROUS_FILE, IS_BADWORD
+from filters.custom_filters import IS_LINK, IS_DANGEROUS_FILE, IS_ARCHIVE_FILE, IS_BADWORD
 from web_dashboard import set_bot_info, start_dashboard_server
 from handlers.moderation import (
     handle_link_violation,
     handle_dangerous_file,
+    handle_archive_file,
     handle_badword_violation,
     handle_flood_control
 )
@@ -101,6 +102,7 @@ def main() -> None:
 
     # --- Register Protection Filters (Higher Priority) ---
     application.add_handler(MessageHandler(IS_DANGEROUS_FILE, handle_dangerous_file), group=1)
+    application.add_handler(MessageHandler(IS_ARCHIVE_FILE, handle_archive_file), group=5)
     application.add_handler(MessageHandler(IS_LINK, handle_link_violation), group=2)
     application.add_handler(MessageHandler(IS_BADWORD, handle_badword_violation), group=3)
     application.add_handler(MessageHandler(filters.TEXT & (~filters.COMMAND), handle_flood_control), group=4)

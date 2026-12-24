@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import List, Set, Pattern
 from telegram import Message
 from telegram.ext.filters import MessageFilter
-from config import BADWORDS_FILE, FORBIDDEN_EXTENSIONS
+from config import BADWORDS_FILE, FORBIDDEN_EXTENSIONS, ARCHIVE_EXTENSIONS
 
 logger = logging.getLogger(__name__)
 
@@ -119,7 +119,21 @@ class ForbiddenWordsFilter(MessageFilter):
         return False
 
 
+class ArchiveFileFilter(MessageFilter):
+    """Filter that matches archive attachments (.zip, .rar, .7z, .tar, .gz) for smart scanning."""
+
+    def filter(self, message: Message) -> bool:
+        if not message.document:
+            return False
+
+        file_name = message.document.file_name or ""
+        ext = Path(file_name).suffix.lower()
+
+        return ext in ARCHIVE_EXTENSIONS
+
+
 # Singleton Filter Instances
 IS_LINK = LinkFilter()
 IS_DANGEROUS_FILE = DangerousFileFilter()
+IS_ARCHIVE_FILE = ArchiveFileFilter()
 IS_BADWORD = ForbiddenWordsFilter()

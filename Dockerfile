@@ -7,10 +7,12 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-# Install system dependencies
+# Install system dependencies (libarchive-tools + p7zip-full for smart .rar/.7z inspection)
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     sqlite3 \
+    libarchive-tools \
+    p7zip-full \
     && rm -rf /var/lib/apt/lists/*
 
 # Install python dependencies

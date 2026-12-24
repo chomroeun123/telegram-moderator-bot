@@ -37,8 +37,18 @@ LOGS_DIR.mkdir(parents=True, exist_ok=True)
 # Protection Settings
 FORBIDDEN_EXTENSIONS = {
     ".exe", ".bat", ".cmd", ".scr", ".com", ".msi",
-    ".ps1", ".vbs", ".js", ".jar", ".apk", ".iso"
+    ".ps1", ".vbs", ".vbe", ".js", ".jse", ".jar",
+    ".apk", ".iso", ".lnk", ".hta", ".dll", ".reg",
+    ".pif", ".wsf", ".chm", ".docm", ".xlsm", ".pptm"
 }
+
+# Archive Extensions (inspected internally instead of blindly blocked)
+ARCHIVE_EXTENSIONS = {
+    ".zip", ".rar", ".7z", ".tar", ".gz", ".tgz"
+}
+
+# Telegram Bot API file download limit (20 MB)
+MAX_ARCHIVE_SCAN_BYTES: int = 20 * 1024 * 1024
 
 # Flood Control Configuration
 FLOOD_MAX_MESSAGES: int = 5       # Max allowed messages
